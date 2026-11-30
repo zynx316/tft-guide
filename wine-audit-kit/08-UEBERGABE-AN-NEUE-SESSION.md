@@ -17,7 +17,8 @@ Stand des Projekts "Audit Weinbau-Software":
   05-BERICHT-VORLAGE, 06-CLAUDE-MD-VORLAGE, 07-UPLOAD-PROMPT-FREUND, 08 (diese Datei).
 - Ziel-Repo für die Software: zynx316/weinbau-software (privat).
   Der Freund lädt den Code mit 07-UPLOAD-PROMPT-FREUND.md hoch.
-  Collaborator: rolke@northnode.dev.
+  Collaborator: GitHub-Account heykes (rolke@northnode.dev).
+  Im Repo liegen ANLEITUNG-UPLOAD.md und audit/ (Startinhalt aus wine-audit-kit/repo-start/).
 
 Nächste Schritte:
 1. Sobald der Code im Repo ist: Repo klonen, Branch audit/fable5 anlegen,
