@@ -16,6 +16,8 @@ Rollen: **1 Master** (plant, verteilt, prüft am Ende) und **1 Worker** (arbeite
 | `04-TASKS-VORLAGE.md` | Format der Aufgabenliste (das „Gedächtnis“ zwischen Master und Worker) |
 | `05-BERICHT-VORLAGE.md` | Aufbau des Endberichts |
 | `06-CLAUDE-MD-VORLAGE.md` | Schlanke `CLAUDE.md` + Settings für deinen Freund (spart dauerhaft Usage) |
+| `07-UPLOAD-PROMPT-FREUND.md` | Prompt, mit dem der Claude deines Freundes alles ins Repo hochlädt |
+| `08-UEBERGABE-AN-NEUE-SESSION.md` | Text, der eine neue Claude-Session auf den aktuellen Stand bringt |
 
 ## Effort-Empfehlung
 
